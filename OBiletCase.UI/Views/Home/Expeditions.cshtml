@@ -32,6 +32,18 @@
                 </div>
             }
         }
+        else
+        {
+            <div class="alert alert-danger" role="alert">
+                sefer bilgisi bulunamadı
+            </div>
+        }
+    }
+    else
+    {
+        <div class="alert alert-danger" role="alert">
+            @Model.ErrorMessage
+        </div>
     }
 </div>
 

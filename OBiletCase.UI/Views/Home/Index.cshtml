@@ -128,7 +128,8 @@
                 return false;
             }
             var dateValue = dateInput.val();
-            window.location.href = `/kesifler?originId=${selectOriginVal}&destinationId=${selectDestinationVal}&originName=${selectOriginText}&destinationName=${selectDestinationText}&departureDate=${dateValue}`;
+            var url = `/kesifler?originId=${selectOriginVal}&destinationId=${selectDestinationVal}&originName=${selectOriginText}&destinationName=${selectDestinationText}&departureDate=${dateValue}`;
+            location.assign(url);
         });
     });
 
